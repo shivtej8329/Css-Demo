@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  background-color: rgb(223, 236, 248);
+}
+
+nav {
+  color: white;
+  background-color: rgb(15, 15, 43);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 60px;
+  overflow: hidden;
+}
+
+.logo {
+  padding-left: 5px;
+}
+.logo img {
+  height: 90px;
+}
+
+.location {
+  padding: 5px;
+}
+
+.location p:nth-child(1) {
+  padding-left: 15px;
+  font-size: 14px;
+}
+
+.location p:nth-child(2) {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.searchbar {
+  padding-left: 10px;
+  height: 35px;
+  width: 600px;
+  padding-left: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.searchbar span:nth-child(1) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 35px;
+  width: 50px;
+  background-color: rgb(142, 142, 193);
+  font-size: 14px;
+}
+
+.searchbar span:nth-child(2) {
+  height: 35px;
+}
+
+.searchbar span:nth-child(2) input {
+  font-weight: bold;
+  width: 520px;
+  padding: 7.7px 10px;
+}
+
+.searchbar span:nth-child(3) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 35px;
+  width: 35px;
+  background-color: rgb(240, 119, 44);
+  font-size: 14px;
+}
+
+.lang {
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px 0 0 5px;
+}
+
+.lang span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lang img {
+  height: 35px;
+}
+
+.signin {
+  padding: 10px;
+}
+
+.signin p:nth-child(1) {
+}
+
+.signin p:nth-child(2) {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.orders {
+  padding: 10px;
+}
+
+.orders p:nth-child(1) {
+}
+
+.orders p:nth-child(2) {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* main content starts */
+
+.img1 {
+  height: 350px;
+  overflow: hidden;
+}
+
+.img1 img:nth-child(1) {
+  width: 100%;
+}
+
+main {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.sections {
+  background-color: white;
+  width: 355px;
+  height: 400px;
+}
+
+.sections h3{
+  text-align: center;
+  padding: 10px;
+}
+
+.images{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.images img{
+  padding: 10px;
+  width: 150px;
+  height: 90px ;
+}
+
+.images p{
+  text-align: center;
+}
+
+
